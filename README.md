@@ -1,4 +1,4 @@
-# Demain c'est loin - IAM
+# Avant c'était bien - IAM
 
 Demain c'est loin, mais j'ai la foi
 Même si le ciel est gris au-dessus des toits
